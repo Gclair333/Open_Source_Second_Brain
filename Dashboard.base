@@ -1,0 +1,18 @@
+views:
+  - type: table
+    name: Projects
+    filters:
+      and:
+        - file.inFolder("01 Projects")
+    order:
+      - file.name
+      - note.status
+      - note.due
+  - type: table
+    name: Inbox (needs sorting)
+    filters:
+      and:
+        - file.inFolder("00 Inbox")
+    order:
+      - file.name
+      - file.ctime

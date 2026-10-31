@@ -1,0 +1,5 @@
+# Keep line endings consistent between Windows and Mac
+* text=auto
+
+# Shell scripts keep LF line endings, so they run in Git Bash on Windows too
+*.sh text eol=lf

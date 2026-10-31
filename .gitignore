@@ -1,0 +1,16 @@
+# Obsidian's per-device layout (open tabs and panes). Changes constantly and causes merge conflicts.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian's cache and trash
+.obsidian/cache
+.trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never commit secrets
+.env
+.env.*
