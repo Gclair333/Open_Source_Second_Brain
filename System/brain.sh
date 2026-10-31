@@ -362,7 +362,7 @@ report_checkins()
 
     else
 
-        printf "Check-ins since the %s's last one, newest first:\n" "${me:-this machine}"
+        if [ -n "$mine" ]; then printf "Check-ins since the %s's last one, newest first:\n" "$me"; else echo 'Recent check-ins, newest first:'; fi
 
         while IFS="$tab" read -r start end _
         do
@@ -585,7 +585,11 @@ sign_on()
 
 status_all()
 {
-    printf 'Status · %s · %s\n\n' "$(this_machine)" "$(now)"
+    local me
+
+    me="$(this_machine)"
+
+    printf 'Status · %s · %s\n\n' "${me:-unknown machine}" "$(now)"
 
     printf 'Vault: %s; %s\n' "$(pull_one "$vault")" "$(repo_state "$vault")"
 
@@ -609,7 +613,8 @@ case "${1:-}" in
 
     todo)
         me="$(this_machine)"
-        printf "The %s's list in Devices.md:\n" "${me:-this machine}"
+        if [ -z "$me" ]; then echo "This machine isn't in the machine table in Devices.md yet."; exit 0; fi
+        printf "The %s's list in Devices.md:\n" "$me"
         machine_list "$me"
         ;;
 
