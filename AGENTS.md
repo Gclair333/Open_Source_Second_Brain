@@ -59,6 +59,7 @@ This folder is the user's Obsidian vault: a personal knowledge base, organized w
 - Write in the user's voice: short, plain, bullet points, absolute dates.
 
 ## Safety and privacy
+- **Stay in this folder.** Read, search, and edit only inside the vault's folder, unless the user points you to another folder or a procedure here sends you to one. Don't search the rest of the computer or look for other copies of this vault; if something seems to need that, ask first.
 - **Never delete notes.** Move them to `04 Archive/`. If a note really is junk, ask first.
 - **Ask before bulk changes** (moving or renaming more than a few files, or restructuring folders). Show the plan as a table first.
 - **Renaming outside Obsidian breaks links,** so update every `[[Old Name]]` in the vault. Moving a note between folders is fine.

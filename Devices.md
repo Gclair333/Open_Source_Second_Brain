@@ -15,7 +15,7 @@ aliases:
 | System | Windows | macOS |
 | User folder | `C:\Users\you` | `/Users/you` |
 | Code folder | `none` | `none` |
-| Vault | The original | Not cloned yet |
+| Vault | Cloned | Not cloned yet |
 | Obsidian | ✅ | Not yet |
 
 ## To do, by machine

@@ -52,7 +52,7 @@ The vault syncs through a private Git repo. `Devices.md` holds a to-do list for 
 - An AI agent that can read files and run commands
 
 ## Privacy
-Keep your copy private. Never commit secrets: `.env` files are ignored, and the rules tell the AI not to open them.
+Keep your copy private. Never commit secrets: `.env` files are ignored, and the rules tell the AI not to open them. They also keep the AI inside the vault's folder unless you point it somewhere else. That's an instruction, not a lock: for a hard wall, run the agent in a sandbox.
 
 ## Roadmap
 - Agents talking to each other over an end-to-end, post-quantum encrypted channel

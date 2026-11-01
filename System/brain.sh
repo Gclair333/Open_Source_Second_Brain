@@ -19,6 +19,10 @@ export GIT_TERMINAL_PROMPT=0
 
 vault="$(cd "$(dirname "$0")/.." && pwd)"
 
+# On Windows, Git gets paths like C:/Users/..., since Git Bash's /c/Users/... breaks when a tool turns off its path conversion (MSYS_NO_PATHCONV)
+
+if command -v cygpath >/dev/null 2>&1; then vault="$(cygpath -m "$vault")"; fi
+
 devices="$vault/Devices.md"
 
 archive_dir="$vault/04 Archive"
@@ -138,7 +142,7 @@ code_folder()
 
     if [ "$(lowercase "$folder")" = 'none' ]; then folder=''; fi
 
-    if [ -n "$folder" ] && command -v cygpath >/dev/null 2>&1; then folder="$(cygpath -u "$folder")"; fi
+    if [ -n "$folder" ] && command -v cygpath >/dev/null 2>&1; then folder="$(cygpath -m "$folder")"; fi
 
     printf '%s' "$folder"
 }
@@ -568,7 +572,7 @@ sign_on()
 
     if [ -z "$me" ]; then
 
-        echo "This machine's user folder isn't in the machine table in Devices.md yet. Add a column for it there."
+        echo "This machine's user folder isn't in the machine table in Devices.md yet. If the table still has the example machines, offer \"Set me up\"; otherwise, ask the user before adding a column."
 
     else
 
