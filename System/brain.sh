@@ -5,7 +5,7 @@
 #   bash System/brain.sh sign-on    Pull the vault and your repos, then print what this machine needs to know
 #   bash System/brain.sh status     For the sign-off: pull the vault, fetch your repos, and list what isn't in sync
 #   bash System/brain.sh todo       Print this machine's list from Devices.md
-#   bash System/brain.sh checkin "PC → Laptop and Mac." "What happened."
+#   bash System/brain.sh checkin "Desktop → Laptop." "What happened."
 #                                   Add a stamped check-in at the top of the log (leave out the text to pipe it in)
 #   bash System/brain.sh rotate     Move the check-ins every machine has signed off past into 04 Archive
 #
@@ -104,7 +104,7 @@ machine_row()
 
 machine_value()
 {
-    # One machine's value from a row of the table: machine_value PC "Code folder"
+    # One machine's value from a row of the table: machine_value Desktop "Code folder"
 
     machine_row "$2" | awk -F'\t' -v me="$1" '$1 == me { print $2; exit }'
 }
@@ -439,7 +439,7 @@ checkin()
 
     if [ -z "$route" ] || { [ $# -lt 2 ] && [ -t 0 ]; }; then
 
-        echo 'Usage: bash System/brain.sh checkin "PC → Laptop and Mac." "What happened."  (or leave out the text and pipe it in)' >&2
+        echo 'Usage: bash System/brain.sh checkin "Desktop → Laptop." "What happened."  (or leave out the text and pipe it in)' >&2
 
         return 1
 

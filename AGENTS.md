@@ -40,7 +40,7 @@ This folder is the user's Obsidian vault: a personal knowledge base, organized w
 ## Every session
 - **Start** with the sign-on. It runs `git pull` before you read or edit anything. Then read the two tables in `Preferences and Writing Style.md` and follow them.
 - **Preferences:** when the user states a preference or corrects how you work, add or update a row there in the same turn, with the date. The newest row wins. Read `Writing Samples.md` before drafting anything in the user's voice, and `Code Style.md` before writing or editing their code.
-- **End** (when the user wraps up, or after a big chunk of work): update **Where we left off** in `Next Steps.md` with what got done, what to start with next, and the open loops, stamped with the date, time, and machine. Keep it short; the daily note holds the full log. If another machine should know something, leave a check-in. Then commit with the machine's name first (`PC: Add the Devices note`) and push. You may run the vault's Git commands yourself.
+- **End** (when the user wraps up, or after a big chunk of work): update **Where we left off** in `Next Steps.md` with what got done, what to start with next, and the open loops, stamped with the date, time, and machine. Keep it short; the daily note holds the full log. If another machine should know something, leave a check-in. Then commit with the machine's name first (`Desktop: Add the Devices note`) and push. You may run the vault's Git commands yourself.
 - **Merge conflict:** stop and walk the user through it. Never force-push or discard changes.
 - **Machine-specific things** (a missing repo or folder, a repo that's behind, a setting) go on that machine's list in `Devices.md` in the same turn, even another machine's. Not in Next Steps.
 

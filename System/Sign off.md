@@ -13,5 +13,5 @@ created: 2026-10-31
 
    Never force-push. Old copies kept on purpose and third-party downloads can stay behind.
 3. **Check this machine's list** (`bash System/brain.sh todo`), and note anything still open.
-4. **Leave the sign-off,** with this machine's own name: `bash System/brain.sh checkin "PC sign-off → all." "What's clean, what you did, what's left, and anything the next session should know."` Then `bash System/brain.sh rotate` moves the check-ins no machine needs anymore into `04 Archive/`.
-5. **Commit the vault** (`PC: Sign off for the night`) and push, then check that `git status` shows it's in sync.
+4. **Leave the sign-off,** with this machine's own name: `bash System/brain.sh checkin "Desktop sign-off → all." "What's clean, what you did, what's left, and anything the next session should know."` Then `bash System/brain.sh rotate` moves the check-ins no machine needs anymore into `04 Archive/`.
+5. **Commit the vault** (`Desktop: Sign off for the night`) and push, then check that `git status` shows it's in sync.
