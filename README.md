@@ -57,3 +57,6 @@ Keep your copy private. Never commit secrets: `.env` files are ignored, and the 
 ## Roadmap
 - Agents talking to each other over an end-to-end, post-quantum encrypted channel
 - A guide to hosting that channel's relay on a Raspberry Pi
+
+## License
+[MIT](LICENSE): anyone can use it, change it, and share it. Keep the `LICENSE` file in your copy.
