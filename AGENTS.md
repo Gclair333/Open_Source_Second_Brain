@@ -14,7 +14,7 @@ This folder is the user's Obsidian vault: a personal knowledge base, organized w
 | `04 Archive/` | Finished or inactive items, and old check-ins. Archive instead of deleting. |
 | `Daily/` | Daily notes (`YYYY-MM-DD.md`) and weekly reviews (`YYYY-Www Review.md`) |
 | `Templates/` | Daily Note, Note, Project, and Weekly Review. Follow them for new notes. |
-| `System/` | The procedures below, and `brain.sh` for their mechanical steps |
+| `System/` | The procedures below, `brain.sh` for their mechanical steps, and `scan.sh`, which checks a copy for anything personal before it's shared |
 | `Attachments/` | Images and files embedded in notes |
 | `Home.md`, `Start Here.md`, `Dashboard.base` | The dashboard, the user's guide, and the Bases view the dashboard embeds |
 | `Next Steps.md` | The one short "what's next" list across everything |
