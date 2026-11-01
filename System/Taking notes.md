@@ -10,6 +10,6 @@ created: 2026-10-31
 - **"Log: …":** append a bullet to today's daily note (`Daily/YYYY-MM-DD.md`). If it doesn't exist yet, create it from `Templates/Daily Note.md`.
 - **About a project?** Also add a dated line to that project note's `## Log`.
 - **"Process my inbox":** for each inbox note, propose where it goes (Project, Area, Resource, Archive, or delete) and what it should link to, as a table. Move the files once the user approves.
-- **"What do I have on X?":** search the vault, summarize what's there, and cite the notes as `[[links]]`. If there's nothing, say so clearly.
+- **"What do I have on X?":** search the vault, summarize what's there, and cite the notes as `[[links]]`. If there's nothing, say so clearly. If your tool has subagents, hand the search to one (`System/Subagents.md`).
 - **"Start a project for X":** create `01 Projects/X.md` from `Templates/Project.md`. Ask for the goal and a due date if they weren't given. A code project also gets `folder` and `repo` in its frontmatter, and a row in [[Code Projects]].
 - **Afterwards,** say in one line where it went and what it links to.

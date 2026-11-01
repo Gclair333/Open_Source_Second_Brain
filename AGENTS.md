@@ -33,6 +33,7 @@ This folder is the user's Obsidian vault: a personal knowledge base, organized w
 | "Refresh my projects" | `System/Refresh projects.md` |
 | "Set me up" (in a fresh copy of this vault) | `System/First run.md` |
 | "Calibrate my style" | `System/Calibrate my style.md` |
+| A read-heavy side job: searching the vault, research, the weekly digest, or, in a code project, finding code, running tests, or reviewing changes | `System/Subagents.md` |
 | Check-ins, machine lists, or Git details beyond the basics below | `System/Syncing.md` |
 | A session in one of the user's code projects is wrapping up | `System/Automatic logging.md` |
 
