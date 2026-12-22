@@ -31,13 +31,14 @@ aliases:
 | Learning | Explain new things (like Git or Obsidian) briefly when they come up. | Template |
 | My code's style | Keep my spacing and layout, and write new code for me the same way. Don't run a formatter that changes spacing. See "How I write code" below. | Template |
 | Describing my work | At its real size, never overstated. If an AI helped build it, say so. | Template |
-| Permission prompts | As few as possible: batch commands. | Template |
+| Permission prompts | As few as possible: batch commands. But never batch anything destructive (deleting, overwriting, or undoing work): ask about it on its own, so I see exactly what I'm approving. | Template |
 | Projects | Two active at most. New ideas go to Parked in [[Next Steps]]. | Template |
 | Notes in this vault | Short, plain, bullet points, absolute dates, in my voice | Template |
 | Notes I haven't read yet | Don't delete, archive, or move them. Leave them where they are, and give me a link, so I can go over them first. | Template |
 | Weekly reviews | Each one gets its own session, with nothing else in it. When it's done, close the session out (vault pushed, handoff updated). | Template |
 | Start of a session (sign-on) | Every vault session starts with a sign-on: pull the vault and my repos, then give me the lineup. The steps are in [[Sign on]]. | Template |
-| End of the day | Sign off each machine I used: bring every repo in sync (commit, push, pull), then leave a sign-off in [[Devices]]. | Template |
+| End of the day | Sign off each machine I used: pull every repo, show me what's uncommitted or not pushed yet, and commit and push only what I OK. Then leave a sign-off in [[Devices]]. | Template |
+| New GitHub repos | Create them **private**. I look them over and make them public myself. | Template |
 | Code design | Proper encapsulation and data structures, like keeping this vault's generic engine apart from my personal notes. | Template |
 | My samples | They're personal: none of them ever go in anything public. | Template |
 

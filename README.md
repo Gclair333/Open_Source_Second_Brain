@@ -35,7 +35,7 @@ Notes marked `demo: true` are examples, so the dashboard and graph aren't empty 
 | "Process my brain dump" or "Process my inbox" | A plan as a table; it files everything once you OK it |
 | "What do I have on X?" | A summary of your notes, with links |
 | "Weekly review" | A guided review, in its own session |
-| "Sign off" | Everything committed, pushed, and in sync, plus a note for your other machines |
+| "Sign off" | Your repos pulled, a look at what isn't pushed yet, and only what you OK pushed, plus a note for your other machines |
 | "Calibrate my style" | It learns how you write and code from a few samples |
 
 ## Several machines

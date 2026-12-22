@@ -5,7 +5,7 @@ created: 2026-10-31
 **Sign off:** when the user signs off a machine (for the night, say), close everything out so the next session starts clean. The machines and check-ins are in [[Devices]].
 
 1. **Run `bash System/brain.sh status`.** It pulls the vault, fetches each of the user's repos, and lists only the ones with uncommitted, unpushed, or incoming work.
-2. **Bring each one in sync yourself:** commit, push, and pull (fast-forward only), so the sign-off is one clean pass. The user's call: in a full sign-off this covers every one of their repos, even one whose own instructions say the user runs Git there. List what you did. Stop and ask instead about:
+2. **Bring each one in sync:** pull (fast-forward only), commit, and push. The "End of the day" row in [[Preferences and Writing Style]] says what you may commit and push on your own. If it asks for an OK first, or doesn't say, show the user what's uncommitted or not pushed yet in each repo, and commit and push only what they OK. A full sign-off covers every one of their repos, even one whose own instructions say the user runs Git there. (The vault itself is step 5.) List what you did. Whatever the row says, stop and ask about:
    - a pull that won't fast-forward
    - a file the user hasn't decided on (check this machine's list)
    - anything that looks like a secret

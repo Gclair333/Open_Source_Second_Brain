@@ -69,7 +69,7 @@ This folder is plain text, so an AI agent can read, search, and edit it, and Obs
 - *"Start a project for [thing]"* creates a project note from the template
 - *"Help me do my weekly review"* walks you through it
 - *"Calibrate my style"* learns how you write and code from a few samples
-- *"Sign off"* at the end of the day brings everything in sync and leaves a note for your other machines
+- *"Sign off"* at the end of the day shows you what isn't pushed yet, pushes what you OK, and leaves a note for your other machines
 
 The AI's instructions for this vault are in `AGENTS.md` (Claude reads it through `CLAUDE.md`), and the step-by-step procedures are in the `System` folder. You can edit them.
 
